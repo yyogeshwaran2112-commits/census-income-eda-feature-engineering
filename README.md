@@ -151,13 +151,13 @@ These results represent the initial model baseline.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/yyogeshwaran2112-commits/census-income-eda-feature-engineering.git
 ```
 
 ### 2. Navigate to the project
 
 ```bash
-cd Week-2-eda-feature-engineering
+cd census-income-eda-feature-engineering
 ```
 
 ### 3. Install dependencies
