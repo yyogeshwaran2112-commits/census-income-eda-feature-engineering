@@ -9,9 +9,6 @@ data/raw/*
 !data/raw/.gitkeep
 data/processed/*.csv
 
-# Generated model
-models/*.joblib
-
 # Notebook checkpoints
 .ipynb_checkpoints/
 
